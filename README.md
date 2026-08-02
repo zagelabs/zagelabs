@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi there, I'm Alfredo Zage 👋
 
-<!--
-**zagelabs/zagelabs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 💻 About Me
 
-Here are some ideas to get you started:
+I'm a Computer Engineering student from Angola 🇦🇴 passionate about technology, problem solving and continuous learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently, I'm building a strong foundation in Python while preparing for a career in Data Engineering and Machine Learning.
+
+
+
+## 🚀 Current Focus
+
+- 🐍 Python
+- 💡 Programming Fundamentals
+- 📊 Data Engineering
+- 🤖 Machine Learning
+
+## 📚 Currently Learning
+
+- Python
+- Git & GitHub
+- Algorithms
+- Data Structures
+
+
+## 🎯 Goal
+
+Build projects, improve every day and become a Data & Machine Learning Engineer.
